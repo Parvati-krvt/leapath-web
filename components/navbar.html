@@ -1,0 +1,39 @@
+<!--
+  components/navbar.html
+  ----------------------------------------------------------------
+  Reference partial. Copy this block into the <body> of any
+  page that needs the global nav. Sub-pages link back to
+  ../index.html#section anchors.
+  ----------------------------------------------------------------
+-->
+<nav class="nav" id="navbar" aria-label="Main navigation">
+  <a href="../index.html#hero" class="nav__logo" aria-label="Leapath home">Leapath<span class="nav__logo-dot">.</span></a>
+
+  <ul class="nav__links">
+    <li><a href="../index.html#colleges">For Colleges</a></li>
+    <li><a href="../index.html#students">For Students</a></li>
+    <li><a href="../index.html#employers">For Employers</a></li>
+    <li><a href="../index.html#training">Training</a></li>
+    <li><a href="../index.html#analytics">Dashboard</a></li>
+    <li><a href="../index.html#insights">Insights</a></li>
+  </ul>
+
+  <div class="nav__cta">
+    <a href="../index.html#contact-form" class="btn btn-outline" style="padding: 0.55rem 1.25rem; font-size: 0.88rem;">Log In</a>
+    <a href="../index.html#contact-form" class="btn btn-primary" style="padding: 0.55rem 1.25rem; font-size: 0.88rem;">Request Demo</a>
+  </div>
+
+  <button class="nav__hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="nav__mobile" id="mobile-nav" role="navigation">
+  <a href="../index.html#colleges">For Colleges</a>
+  <a href="../index.html#students">For Students</a>
+  <a href="../index.html#employers">For Employers</a>
+  <a href="../index.html#training">Training</a>
+  <a href="../index.html#analytics">Dashboard</a>
+  <a href="../index.html#insights">Insights</a>
+  <a href="../index.html#contact-form" class="btn btn-primary" style="text-align: center; margin-top: 0.5rem;">Request Demo</a>
+</div>
